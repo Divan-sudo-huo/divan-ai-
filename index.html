@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101116">
+  <title>Divan AI</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <h2>◈ DIVAN</h2>
+      <button id="newChat">+ New chat</button>
+      <div class="side-label">YOUR ASSISTANT</div>
+      <p class="side-item">◉ Local AI Assistant</p>
+      <div class="sidebar-bottom">
+        <span>LOCAL MODEL</span>
+        <strong id="serverStatus">Checking server...</strong>
+      </div>
+    </aside>
+    <main class="main">
+      <header>
+        <div class="brand">◈ Divan <span>Local AI</span></div>
+        <div class="status">
+          <i></i> <span id="topStatus">Connecting...</span>
+        </div>
+      </header>
+      <section class="chat" id="chat">
+        <div class="welcome" id="welcome">
+          <div class="logo">◈</div>
+          <h1>What can I help with?</h1>
+          <p>Your private AI assistant, running locally on your device.</p>
+          <div class="suggestions">
+            <button class="suggestion">Explain something</button>
+            <button class="suggestion">Help me code</button>
+            <button class="suggestion">Explore an idea</button>
+          </div>
+        </div>
+      </section>
+      <form id="chatForm">
+        <div class="input-area">
+          <textarea id="message" rows="1" placeholder="Message Divan..."></textarea>
+          <button type="submit" id="send">↑</button>
+        </div>
+        <p class="disclaimer">Divan runs locally on your device.</p>
+      </form>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
